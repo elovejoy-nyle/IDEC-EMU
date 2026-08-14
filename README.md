@@ -7,7 +7,7 @@ paths are exercised without a PLC.
 
 
 ```bash
-cd idec_plc_emulator
+cd idec_emu
 python3 idec_emu.py 
 ```
 
